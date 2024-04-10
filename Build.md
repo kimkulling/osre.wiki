@@ -1,5 +1,11 @@
 # Build instructions
-Currently only build from source is supported.
+Currently, only build from source is supported.
+
+## Prerequisites
+- Git is installed
+- CMake is installed
+- For Windows VC2019 or VS 2022 are installed
+- For Linux: G++ or Clang++ are installed
 
 ## Checkout the sources
 
@@ -17,3 +23,21 @@ cmake --preset=default
 cmake --build .
 ```
 
+## Build on Linux with vcpkg
+
+Same as for Windows:
+
+```
+cmake --preset=default
+cmake --build .
+```
+
+## Build on Linux without vcpkg
+At first you need to make sure that the following prerequisites are fulfilled
+- SDL2
+- Glm
+
+```
+cmake
+cmake --build .
+```
