@@ -1,5 +1,5 @@
 # Build instructions
-Currently, only build from source is supported.
+Currently, only build from source is supported. Getting prebuild binaries is planned for the future.
 
 ## Prerequisites
 - Git is installed
@@ -14,7 +14,7 @@ You can checkout the latest sources from Github:
 git clone --recursive https://github.com/kimkulling/osre.git
 ```
 
-You can also download a release version.
+You can also download a released version of the OSRE.
 
 ## Build on Windows
 
@@ -36,6 +36,7 @@ cmake --build .
 At first you need to make sure that the following prerequisites are fulfilled
 - SDL2
 - Glm
+- GTest
 
 ```
 cmake
